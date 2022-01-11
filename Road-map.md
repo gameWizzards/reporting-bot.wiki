@@ -13,9 +13,9 @@
 3. [ADMIN-MENU] Реализовать добавление пользователей через админ меню<br>
 4. [USER-MENU] Реализовать авторизацию для юзера - отправка номера телефона для аутентификации<br>
 5. [USER-MENU] Реализовать диалог "Создание отчета"<br>
-    > create_report_dialog_reference<br>
+    > create_report_dialog_image_reference<br>
 6. [USER-MENU] Реализовать диалог "Удаление отчета"<br>
-    > delete_report_dialog_reference<br>
+    > delete_report_dialog_image_eference<br>
 7. [USER-MENU] Реализовать функционал "Базового сообщения".<br>
     > Отчет:<br>
     > $Дата<br>
